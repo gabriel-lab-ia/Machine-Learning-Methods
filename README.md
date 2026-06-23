@@ -1,4 +1,5 @@
 # Machine Learning Methods
+<img width="1672" height="941" alt="ChatGPT Image 23 de jun  de 2026, 16_11_11" src="https://github.com/user-attachments/assets/0c4034fa-bbdd-49f6-b8ce-e3f5c0ba9b64" />
 
 ## Overview
 
