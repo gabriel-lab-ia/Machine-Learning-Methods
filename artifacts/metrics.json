@@ -1,0 +1,17 @@
+{
+  "accuracy": 0.5826666666666667,
+  "balanced_accuracy": 0.6980952380952381,
+  "precision": 0.41729323308270677,
+  "recall": 0.9866666666666667,
+  "specificity": 0.4095238095238095,
+  "f1": 0.5865257595772787,
+  "roc_auc": 0.9012317460317459,
+  "mcc": 0.3998442724483099,
+  "log_loss": 0.38475997460426264,
+  "brier_score": 0.1220082753182988,
+  "operational_cost": 340000.0,
+  "true_negatives": 215,
+  "false_positives": 310,
+  "false_negatives": 3,
+  "true_positives": 222
+}
